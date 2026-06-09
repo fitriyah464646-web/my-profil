@@ -1,36 +1,132 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
 body {
-    font-family: 'Courier New', Courier, monospace;
-    background-color: rgb(83, 148, 205);
-    margin: 1%;
-    padding: 1%;
-    align-items: center;
-    justify-content: center;
-    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.8;
 }
 
+/* Header */
 header {
-    width: 10%;
-    height: 10%;
-    align-items: center;
-    justify-content: center;
-
+    background: linear-gradient(135deg, #4e73df, #224abe);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
 }
 
-header image {
-    width: 15%;
-    height: 15%;
-    border-radius: 15%;
-    align-items: center;
-    justify-content: center;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    overflow: hidden;
+header img {
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
 }
 
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Main */
 main {
-    align-items: center;
-    justify-content: center;
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Semua section */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #224abe;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4e73df;
+    padding-bottom: 8px;
+}
+
+/* List */
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    padding: 8px 0;
+}
+
+/* Contact */
+.contact li {
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    background-color: #224abe;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-links {
+    margin-top: 15px;
+}
+
+/* Tombol sosial media */
+.footer-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #4e73df;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.footer-button:hover {
+    background-color: white;
+    color: #224abe;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .footer-button {
+        display: block;
+        margin: 10px auto;
+        width: 150px;
+    }
 }
