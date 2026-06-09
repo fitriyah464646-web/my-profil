@@ -1,0 +1,36 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(83, 148, 205);
+    margin: 1%;
+    padding: 1%;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+}
+
+header {
+    width: 10%;
+    height: 10%;
+    align-items: center;
+    justify-content: center;
+
+}
+
+header image {
+    width: 15%;
+    height: 15%;
+    border-radius: 15%;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+main {
+    align-items: center;
+    justify-content: center;
+}
